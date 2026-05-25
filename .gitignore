@@ -1,0 +1,6 @@
+.DS_Store
+.ace-tool/
+.gradle/
+build/
+app/build/
+*.apk
